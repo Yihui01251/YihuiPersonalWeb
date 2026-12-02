@@ -304,25 +304,36 @@ section {
         li {
             flex: 1 1 0;
             min-width: 0;
+            display: flex;
+            align-items: center;
+            padding: 0 2px;
         }
         a {
+            flex: 1 1 auto;
+            min-width: 0;
             display: flex;
             align-items: center;
             justify-content: center;
-            height: $nav-bar-h;
+            height: 40px;
             padding: 0;
-            font-size: 0.9rem;
+            border-radius: 14px;
+            /* 320px 時每格只有約 58px，字級隨寬度縮小，確保「學習紀錄」四個字放得下 */
+            font-size: clamp(0.8rem, 3.8vw, 0.9rem);
             letter-spacing: 0;
             white-space: nowrap;
 
-            /* 底部導覽列不用底線（會貼在螢幕邊緣），目前頁面改用上緣色條標示 */
+            /* 底部導覽列不用底線（會貼在螢幕邊緣） */
             &,
             &:hover {
                 border-bottom: none;
             }
+            /* 目前頁面：選單內部的實心膠囊。四周都是選單自己的米白底，
+               不會與捲到選單後方的頁面內容（同為深青色）混在一起 */
             &.nav-link--active {
                 border-bottom: none;
-                background: linear-gradient($color-wave, $color-wave) top center / 28px 3px no-repeat;
+                background-color: $color-wave;
+                color: $font-color-white;
+                font-weight: 700;
             }
         }
     }
