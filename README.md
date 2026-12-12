@@ -101,8 +101,6 @@ ADMIN_TOKEN=自訂一組字串
 
 靜態檔由 Cloudflare 直接回應，只有 `/api/*` 會進到 Worker；其餘找不到的路徑回 `index.html`，由前端路由處理。
 
-GitHub Pages 仍可用 `npm run deploy:ghpages` 部署純前端版本。那個環境沒有後端，留言板會顯示無法使用，作品瀏覽數不顯示。
-
 ## CI
 
 每個 PR 與 `master` 的推送都會執行 lint、型別檢查、測試與建置（`.github/workflows/ci.yml`）。
