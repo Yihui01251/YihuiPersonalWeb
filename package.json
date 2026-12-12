@@ -14,8 +14,7 @@
     "lint": "eslint .",
     "typecheck": "tsc -p worker",
     "test": "vitest run",
-    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
-    "deploy:ghpages": "npm run fonts && vite build --base=/YihuiPersonalWeb/ && node scripts/spa-fallback.mjs && gh-pages -d dist"
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy"
   },
   "dependencies": {
     "hono": "^4.13.19",
@@ -33,7 +32,6 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "gh-pages": "^6.3.0",
     "globals": "^17.14.0",
     "jsdom": "^31.0.1",
     "sass-embedded": "^1.108.2",
