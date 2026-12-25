@@ -3,7 +3,9 @@
 export const PROJECT_IDS = [
   "media-platform",
   "sports-data",
+  "agent-team",
   "ai-standards",
+  "survey-optimization",
   "finance-edu",
   "ai-extension",
   "course-matching",

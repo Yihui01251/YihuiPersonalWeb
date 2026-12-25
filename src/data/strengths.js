@@ -34,10 +34,10 @@ export const strengths = [
   },
   {
     title: "把規範變成團隊工具",
-    summary: "發現口頭影響不夠穩定，就把規範做成自動執行的機制：AI 文件同步、CI 的 AI 審查、Claude Code Plugin。",
+    summary: "發現口頭影響不夠穩定，就把規範做成自動執行的機制：AI 文件同步、Claude Code Plugin，以及有審查與核准流程的 Agent team。",
     points: [
       "建立團隊前端規範 repo，打包成 Claude Code Plugin 供同事一鍵安裝",
-      "GitLab CI：測試強制通過後才做 AI MR Code Review",
+      "自建 Agent 指揮中心：九個角色分工，作者不能審查自己的工作，高風險變更要 Security 簽核與手機動態碼",
       "ai-docs：把技術文件以 block-level diff 自動同步到 Notion",
     ],
   },

@@ -30,7 +30,7 @@ const Home = () => {
 
         <p className="hero-desc">
           凌群電腦前端工程師。Channel+ 教育廣播電台前台（Nuxt 3 SSR）主要開發者、主導體大運動資料庫重構；
-          用契約、分層與測試約束 AI 產出，並把這套做法做成團隊的 Claude Code Plugin 與 CI AI 審查。
+          用契約、分層與測試約束 AI 產出，並把這套做法做成團隊的 Claude Code Plugin 與多 Agent 協作平台。
         </p>
         <div className="hero-cta">
           <Link to="/portfolio" className="btn-primary">查看作品集</Link>
@@ -59,7 +59,7 @@ const Home = () => {
           <div className="fact fact--accent">
             <p className="fact-label">AI 工作流</p>
             <p className="fact-value fact-value--sm">團隊 AI 工具鏈</p>
-            <p className="fact-note">Claude Code Plugin · CI AI 審查 · Notion 同步</p>
+            <p className="fact-note">Claude Code Plugin · Agent team · Notion 同步</p>
           </div>
         </div>
       </section>
@@ -106,7 +106,7 @@ const Home = () => {
             <p className="portfolio-teaser-title">
               你能<span>看</span>到...
             </p>
-            <p>Nuxt3 SSR、權限系統、分層架構、AI 工具鏈，共 {projects.length} 件作品</p>
+            <p>Nuxt3 SSR、全端 API、分層架構、Agent team，共 {projects.length} 件作品</p>
             <Link to="/portfolio" className="btn-outline">觀看作品集</Link>
           </div>
         </div>

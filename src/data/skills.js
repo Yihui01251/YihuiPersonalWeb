@@ -8,26 +8,26 @@ export const skillGroups = [
   {
     key: "backend",
     label: "後端（延伸中）",
-    items: ["Node.js", "Nuxt Server Routes (Nitro)", "REST API"],
+    items: ["Node.js", "Nuxt Server Routes (Nitro)", "REST API", "Fastify", "Hono", "SQLite / D1", "WebSocket"],
   },
   {
     key: "quality",
     label: "測試 / 品質",
-    items: ["Vitest", "Playwright", "Gherkin", "ESLint / Prettier", "Husky", "GitLab CI", "A11y (WCAG AA)", "CSP"],
+    items: ["Vitest", "Playwright", "Gherkin", "ESLint / Prettier", "Husky", "A11y (WCAG AA)", "CSP"],
   },
   {
     key: "ai",
     label: "AI 工具",
-    items: ["Claude Code", "OpenAI Codex", "OpenAI API", "ChatGPT", "Gemini", "Antigravity", "Notion API"],
+    items: ["Claude Code", "OpenAI Codex", "OpenAI API", "ChatGPT", "Gemini", "Antigravity", "MCP", "Notion API"],
   },
 ];
 
-// AI 實際應用：核心觀點是用介面契約、分層、測試與 CI 門禁約束 AI 的產出，再把做法變成團隊可安裝的工具
+// AI 實際應用：核心觀點是用介面契約、分層、測試與審查流程約束 AI 的產出，再把做法變成團隊可安裝的工具
 export const aiPractices = [
   {
     tag: "核心做法",
     title: "用契約與測試約束 AI 產出",
-    desc: "先用 TypeScript 契約與 Gherkin 情境定義好「對的樣子」，再讓 AI 產生測試與實作；分層架構與 CI 門禁守住品質。",
+    desc: "先用 TypeScript 契約與 Gherkin 情境定義好「對的樣子」，再讓 AI 產生測試與實作；分層架構與審查流程守住品質。",
   },
   {
     tag: "Claude Code",
@@ -35,9 +35,9 @@ export const aiPractices = [
     desc: "把 9 份前端規範重構成 AI Agent Skill 並加上決策樹調度，打包成 Plugin Marketplace，同事一鍵安裝。",
   },
   {
-    tag: "GitLab CI",
-    title: "AI Code Review 接進流水線",
-    desc: "測試強制通過後才做 AI MR Code Review；以 Tag 發版到 Package Registry 讓各專案拉取。",
+    tag: "Agent team",
+    title: "九個角色分工的 Agent 團隊",
+    desc: "自建 Hub 讓 Agent 領任務、互相審查；提問與變更都送到同一個網頁由我核准，規則由後端強制執行。",
   },
   {
     tag: "OpenAI API",
