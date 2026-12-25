@@ -561,3 +561,23 @@ header.header--dark {
 
 
 
+
+/* 手機版：中文字距收窄、避免單字成行，每行可讀字數較多 */
+@media (max-width: 640px) {
+    h1,
+    h2,
+    h3 {
+        letter-spacing: 0.04rem;
+        text-wrap: balance;
+    }
+    p,
+    li {
+        letter-spacing: 0.03rem;
+        text-wrap: pretty;
+    }
+    /* 頁尾連結排成一行 */
+    footer div {
+        width: 100%;
+        gap: 8px 20px;
+    }
+}

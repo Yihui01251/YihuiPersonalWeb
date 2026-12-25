@@ -1,10 +1,13 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { categoryLabel } from "./ProjectCard";
 
 // Figma「作品集/詳情」：{ 作品名稱 }、作品圖、{ 作品介紹 }，左右箭頭切換作品
 // 使用原生 <dialog>：內建 Esc 關閉、焦點鎖定與背景不可互動
 const ProjectModal = ({ project, views = null, onClose, onPrev, onNext }) => {
   const dialogRef = useRef(null);
+  // 記錄放大中的作品 id：切換或關閉作品後自然失效
+  const [zoomedId, setZoomedId] = useState(null);
+  const zoomed = Boolean(project) && zoomedId === project.id;
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -12,14 +15,30 @@ const ProjectModal = ({ project, views = null, onClose, onPrev, onNext }) => {
     if (!project && dialog.open) dialog.close();
   }, [project]);
 
+  const closeZoom = () => setZoomedId(null);
+
+  const handleClose = () => {
+    closeZoom();
+    onClose();
+  };
+
+  // 放大檢視時，Esc 只收起放大圖，不關閉整個對話框
+  const handleCancel = (e) => {
+    if (!zoomed) return;
+    e.preventDefault();
+    closeZoom();
+  };
+
   const handleKeyDown = (e) => {
+    // 放大檢視時方向鍵用來平移圖片
+    if (zoomed) return;
     if (e.key === "ArrowLeft") onPrev();
     if (e.key === "ArrowRight") onNext();
   };
 
   // 點擊對話框外的遮罩時關閉
   const handleBackdropClick = (e) => {
-    if (e.target === dialogRef.current) onClose();
+    if (e.target === dialogRef.current) handleClose();
   };
 
   return (
@@ -28,14 +47,15 @@ const ProjectModal = ({ project, views = null, onClose, onPrev, onNext }) => {
     <dialog
       ref={dialogRef}
       className="project-modal"
-      onClose={onClose}
+      onClose={handleClose}
+      onCancel={handleCancel}
       onKeyDown={handleKeyDown}
       onClick={handleBackdropClick}
       aria-labelledby="project-modal-title"
     >
       {project && (
         <div className="project-modal-inner">
-          <button type="button" className="project-modal-close" onClick={onClose} aria-label="關閉">
+          <button type="button" className="project-modal-close" onClick={handleClose} aria-label="關閉">
             ×
           </button>
 
@@ -67,7 +87,14 @@ const ProjectModal = ({ project, views = null, onClose, onPrev, onNext }) => {
             </button>
             <div className="project-modal-screen">
               {project.image ? (
-                <img src={project.image} alt={`${project.title} 畫面`} />
+                <button
+                  type="button"
+                  className="project-modal-zoom-trigger"
+                  onClick={() => setZoomedId(project.id)}
+                >
+                  <img src={project.image} alt={`${project.title} 畫面`} />
+                  <span className="project-modal-zoom-hint">點圖放大</span>
+                </button>
               ) : (
                 <p className="project-modal-summary">{project.summary}</p>
               )}
@@ -107,6 +134,16 @@ const ProjectModal = ({ project, views = null, onClose, onPrev, onNext }) => {
               {project.links.github && (
                 <a href={project.links.github} target="_blank" rel="noreferrer" className="btn-outline">GitHub</a>
               )}
+            </div>
+          )}
+          {zoomed && (
+            <div className="project-modal-zoom">
+              <button type="button" className="project-modal-zoom-close" onClick={closeZoom}>
+                關閉放大圖
+              </button>
+              <div className="project-modal-zoom-scroll">
+                <img src={project.image} alt={`${project.title} 放大畫面`} />
+              </div>
             </div>
           )}
         </div>
