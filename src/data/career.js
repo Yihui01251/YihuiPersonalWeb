@@ -45,7 +45,8 @@ export const growthStages = [
     title: "團隊基礎建設與售前評估",
     period: "2026",
     points: [
-      "把規範做成能自動執行的機制：AI 文件同步、GitLab CI 的 AI 審查、Claude Code Plugin",
+      "把規範做成能自動執行的機制：AI 文件同步、AI Agent Skill、Claude Code Plugin",
+      "自建多 Agent 協作平台：九個角色分工，審查與核准規則由後端強制",
       "負責人天估算、標案範圍定案與產品 Story 文件",
       "處理的問題延伸到政府網站合規面：CSP、WAF、無障礙 AA、SEO",
     ],
@@ -78,4 +79,5 @@ export const aiTimeline = [
   { period: "2025", tools: "ChatGPT；年底開始使用 OpenAI Codex", note: "運動資料庫加入 codex.config.json" },
   { period: "2026.01 — 03", tools: "Gemini、Antigravity", note: "ai-docs 串接 OpenAI API" },
   { period: "2026.04 起", tools: "Claude Code", note: "GitLab MR 規範、Plugin、Tester 與 Verifier subagent" },
+  { period: "2026.12 起", tools: "Agent team（Claude Code、Antigravity）", note: "自建 Hub 管理九個角色的任務、審查與變更核准" },
 ];

@@ -1,5 +1,5 @@
 // 作品集資料：頁面只負責渲染，新增 / 修改專案只需編輯此檔
-// 內容依據「專案經歷與成長脈絡（2026-11 定稿版）」：只寫查得到或能口頭說明的事實
+// 內容依據「專案經歷與成長脈絡（2026-11 定稿版）」與各專案 repo：只寫查得到或能口頭說明的事實
 // category: frontend | fullstack | ai
 // links: 僅放公開 repo / demo；公司專案不附連結
 import projectImages from "../assets/images/projects";
@@ -61,27 +61,71 @@ export const projects = [
     links: {},
   },
   {
+    id: "agent-team",
+    title: "Agent 指揮中心",
+    type: "內部工具",
+    period: "2026.12 — 至今",
+    role: "建立者：流程與權限規則設計、變更核准與驗收；實作由我與 Agent 協作完成",
+    featured: true,
+    category: ["fullstack", "ai"],
+    tech: ["Node.js", "Fastify", "SQLite", "WebSocket", "MCP", "TypeScript", "React", "Vue3", "Vitest"],
+    summary:
+      "讓九個角色的 AI Agent 像團隊一樣分工的全端系統。後端 Hub 管理任務、訊息、變更單與審查，我在一個網頁上看狀態、回答問題並核准變更。",
+    highlights: [
+      "後端：Fastify REST API 與 WebSocket 即時更新，資料存 SQLite；資料表以版本化 migration 升級，升級前自動備份並驗證",
+      "Agent 透過 MCP 工具領任務、傳訊息、送審；身分由各自的 token 決定，不由 Agent 自報",
+      "九個角色：協調者、PM、SA、UI/UX、前端、後端、QA、Security、Infra，各有職責與權限",
+      "規則由後端強制，不靠提示詞：作者不能審查自己的工作，改動系統前要有核准的變更單，只有我能把任務標成完成",
+      "高風險變更需要 Security 簽核，再加上手機動態碼（TOTP）才能核准",
+      "依角色風險配置模型與推理強度，控制用量；部分角色啟動失敗時自動改用備援模型",
+      "前端先以 Vue 3 完成，再改寫為 React 版，補上手機版面與無障礙修正",
+      "後端 33 個測試檔、715 個測試案例",
+    ],
+    ai: "把 AI 協作從「一個人對一個 Agent」變成有分工、審查與核准流程的團隊",
+    image: projectImages["agent-team"],
+    links: {},
+  },
+  {
     id: "ai-standards",
     title: "團隊前端規範與 AI 工具鏈",
     type: "團隊工具",
     period: "2025.12 — 至今",
     role: "建立者與維護者",
-    featured: true,
     category: ["ai", "fullstack"],
-    tech: ["Node.js", "OpenAI API", "Notion API", "Claude Code Plugin", "GitLab CI"],
+    tech: ["Node.js", "OpenAI API", "Notion API", "Claude Code Plugin"],
     summary:
-      "發現口頭影響不夠穩定，於是把團隊規範做成能自動執行的機制：AI 文件同步、GitLab CI 的 AI 審查，以及同事一鍵安裝的 Claude Code Plugin。",
+      "發現口頭影響不夠穩定，於是把團隊規範做成能自動執行的機制：AI 文件同步、依任務載入的 AI Agent Skill，以及同事一鍵安裝的 Claude Code Plugin。",
     highlights: [
       "2025-12：建立 AI 協作規則與前端規範文件",
       "2026-01：ai-docs，依 Git 暫存的變更產生文件並同步到 Notion",
       "2026-03：把 9 份規範重構成 AI Agent Skill，加上決策樹調度",
-      "2026-04：GitLab CI 流水線，測試強制通過後才做 AI MR Code Review；以 Tag 發版到 Package Registry 給各專案拉取",
       "2026-05：打包成 Claude Code Plugin Marketplace；Notion 同步改為 block-level diff，保留同事手動加的截圖",
       "2026-11：User Story 驗收條件同步到 Notion Story 資料庫",
       "工具本身有 85 個測試案例",
     ],
     ai: "本專案本身就是團隊的 AI 開發工具鏈",
     image: projectImages["ai-standards"],
+    links: {},
+  },
+  {
+    id: "survey-optimization",
+    title: "金融教育問卷系統優化",
+    type: "公司專案",
+    period: "2026.12 — 進行中",
+    role: "前端主責，並往後端延伸（後端由另一位工程師主責）",
+    category: ["fullstack", "frontend", "ai"],
+    tech: ["Vue3", "Pinia", "Vuetify3", "Node.js", "PostgreSQL", "Redis", "Docker"],
+    summary:
+      "既有問卷與課程平台的新一期優化。我從前端往後端延伸，先在本機把整套後端跑起來，讓前後端可以一起開發與除錯；工項以 Agent team 分工推進。",
+    highlights: [
+      "把需求拆成工項，估算人天、優先順序與難易度，排出每週進度",
+      "建立本機全端開發環境：Node.js 後端直接執行，PostgreSQL 與 Redis 以 Docker 提供，前端代理到本機 API",
+      "釐清後端跨服務的登入驗證流程，作為本機前後端一起除錯的基礎",
+      "以 Agent team 分工，任務、提問與變更都經過我確認",
+      "規劃前端備援人力的培養方式，把適合的工項拆成循序漸進的工單",
+    ],
+    ai: "用自建的 Agent 指揮中心推進實際專案",
+    image: projectImages["survey-optimization"],
     links: {},
   },
   {
