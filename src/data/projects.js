@@ -114,13 +114,11 @@ export const projects = [
     period: "2026.12 — 進行中",
     role: "前端主責，並往後端延伸（後端由另一位工程師主責）",
     category: ["fullstack", "frontend", "ai"],
-    tech: ["Vue3", "Pinia", "Vuetify3", "Node.js", "PostgreSQL", "Redis", "Docker"],
+    tech: ["Vue3", "Pinia", "Vuetify3", "REST API"],
     summary:
-      "既有問卷與課程平台的新一期優化。我從前端往後端延伸，先在本機把整套後端跑起來，讓前後端可以一起開發與除錯；工項以 Agent team 分工推進。",
+      "既有問卷與課程平台的新一期優化。我主責前端，並在這一期開始接觸後端；工項以 Agent team 分工推進。",
     highlights: [
       "把需求拆成工項，估算人天、優先順序與難易度，排出每週進度",
-      "建立本機全端開發環境：Node.js 後端直接執行，PostgreSQL 與 Redis 以 Docker 提供，前端代理到本機 API",
-      "釐清後端跨服務的登入驗證流程，作為本機前後端一起除錯的基礎",
       "以 Agent team 分工，任務、提問與變更都經過我確認",
       "規劃前端備援人力的培養方式，把適合的工項拆成循序漸進的工單",
     ],
