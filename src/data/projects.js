@@ -113,7 +113,7 @@ export const projects = [
     type: "公司專案",
     period: "2026.12 — 進行中",
     role: "前端主責，並往後端延伸（後端由另一位工程師主責）",
-    category: ["fullstack", "frontend", "ai"],
+    category: ["frontend", "ai"],
     tech: ["Vue3", "Pinia", "Vuetify3", "REST API"],
     summary:
       "既有問卷與課程平台的新一期優化。我主責前端，並在這一期開始接觸後端；工項以 Agent team 分工推進。",
