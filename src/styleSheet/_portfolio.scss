@@ -473,3 +473,146 @@
         color: $color-wave;
     }
 }
+
+/* ---------- 作品截圖放大檢視 ---------- */
+.project-modal-zoom-trigger {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: zoom-in;
+
+    &:focus-visible {
+        outline: 3px solid $color-peach;
+        outline-offset: -3px;
+    }
+}
+.project-modal-zoom-hint {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    padding: 4px 12px;
+    border-radius: $border-radius-tag;
+    background-color: rgba($font-color-deepBlue, 0.85);
+    color: $font-color-white;
+    font-size: 0.8rem;
+}
+.project-modal-zoom {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    background-color: $font-color-deepBlue;
+}
+.project-modal-zoom-close {
+    align-self: flex-end;
+    min-height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: $border-radius-tag;
+    background-color: $background-color-beach-white;
+    color: $font-color-deepBlue;
+    font-weight: 700;
+}
+/* 可左右、上下滑動查看細節，也支援雙指縮放 */
+.project-modal-zoom-scroll {
+    flex: 1;
+    display: flex;
+    overflow: auto;
+
+    img {
+        width: max(100%, 960px);
+        height: auto;
+        flex-shrink: 0;
+        margin: auto 0;
+    }
+}
+
+/* ---------- 手機版：圖片加大、間距收斂 ---------- */
+@media (max-width: 640px) {
+    .portfolio-content {
+        padding: 24px 16px 48px;
+    }
+    .project-grid {
+        gap: 40px;
+    }
+    .project-card {
+        gap: 14px;
+    }
+    .project-folder {
+        aspect-ratio: auto;
+        padding: 8px;
+        border-radius: 6px 20px 20px 20px;
+
+        img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 10;
+        }
+    }
+    /* 沒有截圖的卡片維持原本比例 */
+    .project-folder:not(:has(img)) {
+        aspect-ratio: 16 / 10;
+    }
+
+    /* 詳情改為接近滿版，截圖吃滿寬度 */
+    .project-modal {
+        width: 100vw;
+        max-width: 100vw;
+        height: 100dvh;
+        max-height: 100dvh;
+        border-radius: 0;
+    }
+    .project-modal-inner {
+        padding: 24px 16px 40px;
+        gap: 16px;
+    }
+    .project-modal-close {
+        right: 6px;
+        top: 12px;
+        width: 44px;
+        height: 44px;
+    }
+    .project-modal-title {
+        font-size: 1.4rem;
+    }
+    /* 箭頭移到圖片下方，不再佔用圖片寬度 */
+    .project-modal-media {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    .project-modal-screen {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        min-height: 0;
+        padding: 16px;
+        border-width: 2px;
+    }
+    .project-modal-arrow {
+        width: 44px;
+        height: 44px;
+
+        &:last-child {
+            justify-self: end;
+        }
+    }
+
+    .note-grid {
+        gap: 16px;
+    }
+    .note-card {
+        padding: 22px 22px 56px;
+
+        &::after {
+            right: 12px;
+        }
+    }
+    .note-pill {
+        left: 22px;
+    }
+}
