@@ -616,3 +616,63 @@
         left: 22px;
     }
 }
+
+/* ---------- 作品多圖縮圖列 ---------- */
+.project-modal-caption {
+    text-align: center;
+    font-size: 0.85rem;
+}
+.project-modal-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.project-modal-thumb {
+    width: 96px;
+    padding: 0;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    overflow: hidden;
+    background: none;
+    opacity: 0.6;
+
+    img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+    }
+    &[aria-pressed="true"] {
+        border-color: $color-wave;
+        opacity: 1;
+    }
+    &:focus-visible {
+        outline: 2px solid $color-wave;
+        outline-offset: 2px;
+    }
+}
+
+/* 手機版箭頭加上文字，避免和下方的圖片縮圖混淆 */
+@media (max-width: 640px) {
+    .project-modal-arrow {
+        width: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 0 8px;
+        border-radius: $border-radius-tag;
+
+        &::after {
+            content: "上一個作品";
+            font-size: 0.85rem;
+        }
+        &:last-child::before {
+            content: "下一個作品";
+            font-size: 0.85rem;
+        }
+        &:last-child::after {
+            content: none;
+        }
+    }
+}

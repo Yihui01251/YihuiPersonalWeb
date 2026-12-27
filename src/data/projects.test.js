@@ -20,6 +20,8 @@ describe("作品資料", () => {
     expect(project.title).toBeTruthy();
     expect(project.summary).toBeTruthy();
     expect(project.image).toBeTruthy();
+    expect(project.gallery.length).toBeGreaterThan(1);
+    project.gallery.forEach((shot) => expect(shot.caption).toBeTruthy());
     expect(project.tech.length).toBeGreaterThan(0);
     expect(project.highlights.length).toBeGreaterThan(0);
   });
