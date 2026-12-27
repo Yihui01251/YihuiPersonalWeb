@@ -46,6 +46,12 @@ import personalSiteModalPage from "./personal-site-modal-page.webp";
 import personalSiteNotePage from "./personal-site-note-page.webp";
 import personalSiteGuestPage from "./personal-site-guest-page.webp";
 import personalSiteMobile from "./personal-site-mobile.webp";
+import agentTeamBoardPage from "./agent-team-board-page.webp";
+import agentTeamPendingPage from "./agent-team-pending-page.webp";
+import agentTeamAgentsPage from "./agent-team-agents-page.webp";
+import agentTeamChatPage from "./agent-team-chat-page.webp";
+import agentTeamResultsPage from "./agent-team-results-page.webp";
+import agentTeamMobile from "./agent-team-mobile.webp";
 
 const projectGalleries = {
   "media-platform": [
@@ -67,7 +73,13 @@ const projectGalleries = {
     { src: sportsData2, caption: "重構後的分層架構（示意圖）" },
   ],
   "agent-team": [
-    { src: agentTeam, caption: "任務看板（示意圖）" },
+    { src: agentTeam, caption: "總覽" },
+    { src: agentTeamBoardPage, caption: "待辦看板" },
+    { src: agentTeamPendingPage, caption: "變更單核准" },
+    { src: agentTeamAgentsPage, caption: "Agent 狀態" },
+    { src: agentTeamChatPage, caption: "Agent 對話" },
+    { src: agentTeamResultsPage, caption: "成果與審查狀態" },
+    { src: agentTeamMobile, caption: "手機版：總覽、看板、核准" },
     { src: agentTeam2, caption: "任務流程與審查規則（示意圖）" },
   ],
   "ai-standards": [
