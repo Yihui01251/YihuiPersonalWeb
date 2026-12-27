@@ -1,7 +1,6 @@
 // 作品圖片：檔名以 src/data/projects.js 的 id 開頭，第一張同時作為卡片封面
 // 公司專案的畫面取自公開頁面或示範資料，並隱藏客戶 Logo 與名稱；
 // 標示「示意圖」者是依作品內容繪製，不是系統實際畫面
-import mediaPlatform from "./media-platform.webp";
 import mediaPlatform2 from "./media-platform-2.webp";
 import sportsData from "./sports-data.webp";
 import sportsData2 from "./sports-data-2.webp";
@@ -26,16 +25,41 @@ import personalSite2 from "./personal-site-2.webp";
 import personalSite3 from "./personal-site-3.webp";
 import mediaPlatform3 from "./media-platform-3.webp";
 import mediaPlatform4 from "./media-platform-4.webp";
-import mediaPlatform5 from "./media-platform-5.webp";
 import playBallNow3 from "./play-ball-now-3.webp";
 import playBallNow4 from "./play-ball-now-4.webp";
+import cpHome from "./cp-home.webp";
+import mediaPlatformPlayerPage from "./media-platform-player-page.webp";
+import mediaPlatformProgramPage from "./media-platform-program-page.webp";
+import mediaPlatformSearchPage from "./media-platform-search-page.webp";
+import mediaPlatformExplorePage from "./media-platform-explore-page.webp";
+import mediaPlatformCoursesPage from "./media-platform-courses-page.webp";
+import mediaPlatformAwardsPage from "./media-platform-awards-page.webp";
+import mediaPlatformLoginPage from "./media-platform-login-page.webp";
+import mediaPlatformMobile from "./media-platform-mobile.webp";
+import playBallNowApplyPage from "./play-ball-now-apply-page.webp";
+import playBallNowNoticePage from "./play-ball-now-notice-page.webp";
+import playBallNowCollectPage from "./play-ball-now-collect-page.webp";
+import playBallNowPersonalPage from "./play-ball-now-personal-page.webp";
+import playBallNowMobile from "./play-ball-now-mobile.webp";
+import personalSiteAboutPage from "./personal-site-about-page.webp";
+import personalSiteModalPage from "./personal-site-modal-page.webp";
+import personalSiteNotePage from "./personal-site-note-page.webp";
+import personalSiteGuestPage from "./personal-site-guest-page.webp";
+import personalSiteMobile from "./personal-site-mobile.webp";
 
 const projectGalleries = {
   "media-platform": [
-    { src: mediaPlatform, caption: "前台首頁" },
+    { src: cpHome, caption: "前台首頁" },
+    { src: mediaPlatformPlayerPage, caption: "單集頁與播放器" },
+    { src: mediaPlatformProgramPage, caption: "節目頁與單集列表" },
+    { src: mediaPlatformSearchPage, caption: "全站搜尋結果" },
+    { src: mediaPlatformExplorePage, caption: "探索：標籤與排行" },
     { src: mediaPlatform3, caption: "語言分類頁" },
     { src: mediaPlatform4, caption: "親子專區" },
-    { src: mediaPlatform5, caption: "單集播放頁" },
+    { src: mediaPlatformCoursesPage, caption: "課程列表" },
+    { src: mediaPlatformAwardsPage, caption: "得獎節目" },
+    { src: mediaPlatformLoginPage, caption: "會員登入" },
+    { src: mediaPlatformMobile, caption: "手機版：首頁、播放器、節目頁" },
     { src: mediaPlatform2, caption: "SSR 與 CSR 共用資料流（示意圖）" },
   ],
   "sports-data": [
@@ -73,12 +97,22 @@ const projectGalleries = {
   "play-ball-now": [
     { src: playBallNow, caption: "網站首頁" },
     { src: playBallNow3, caption: "臨打貼文列表" },
+    { src: playBallNowApplyPage, caption: "報名與行程彈窗" },
     { src: playBallNow4, caption: "發文找人與即時預覽" },
+    { src: playBallNowNoticePage, caption: "我的行程" },
+    { src: playBallNowCollectPage, caption: "我的收藏" },
+    { src: playBallNowPersonalPage, caption: "個人檔案" },
+    { src: playBallNowMobile, caption: "手機版：首頁、發文、個人檔案" },
     { src: playBallNow2, caption: "使用流程（示意圖）" },
   ],
   "personal-site": [
     { src: personalSite, caption: "首頁" },
+    { src: personalSiteAboutPage, caption: "關於我" },
     { src: personalSite2, caption: "作品集頁" },
+    { src: personalSiteModalPage, caption: "作品詳情" },
+    { src: personalSiteNotePage, caption: "學習紀錄" },
+    { src: personalSiteGuestPage, caption: "留言板" },
+    { src: personalSiteMobile, caption: "手機版：首頁、作品集、詳情" },
     { src: personalSite3, caption: "全端架構（示意圖）" },
   ],
 };
