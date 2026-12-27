@@ -27,7 +27,7 @@ import mediaPlatform3 from "./media-platform-3.webp";
 import mediaPlatform4 from "./media-platform-4.webp";
 import playBallNow3 from "./play-ball-now-3.webp";
 import playBallNow4 from "./play-ball-now-4.webp";
-import cpHome from "./cp-home.webp";
+import mediaPlatform from "./media-platform.webp";
 import mediaPlatformPlayerPage from "./media-platform-player-page.webp";
 import mediaPlatformProgramPage from "./media-platform-program-page.webp";
 import mediaPlatformSearchPage from "./media-platform-search-page.webp";
@@ -49,7 +49,7 @@ import personalSiteMobile from "./personal-site-mobile.webp";
 
 const projectGalleries = {
   "media-platform": [
-    { src: cpHome, caption: "前台首頁" },
+    { src: mediaPlatform, caption: "前台首頁" },
     { src: mediaPlatformPlayerPage, caption: "單集頁與播放器" },
     { src: mediaPlatformProgramPage, caption: "節目頁與單集列表" },
     { src: mediaPlatformSearchPage, caption: "全站搜尋結果" },
