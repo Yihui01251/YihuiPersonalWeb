@@ -2,7 +2,7 @@
 // 內容依據「專案經歷與成長脈絡（2026-11 定稿版）」與各專案 repo：只寫查得到或能口頭說明的事實
 // category: frontend | fullstack | ai
 // links: 僅放公開 repo / demo；公司專案不附連結
-import projectImages from "../assets/images/projects";
+import projectGalleries from "../assets/images/projects";
 
 export const PROJECT_FILTERS = [
   { key: "all", label: "全部" },
@@ -11,7 +11,7 @@ export const PROJECT_FILTERS = [
   { key: "ai", label: "AI 應用" },
 ];
 
-export const projects = [
+const entries = [
   {
     id: "media-platform",
     title: "Channel+ 教育廣播電台前台",
@@ -33,7 +33,6 @@ export const projects = [
       "32 個測試檔，其中 4 個為 Playwright E2E",
       "2026-09 負責 STT 逐字稿與字幕整合的範圍定案與人天評估",
     ],
-    image: projectImages["media-platform"],
     links: {},
   },
   {
@@ -57,7 +56,6 @@ export const projects = [
       "發布 CHANGELOG v0.1.0（2025-12-03），之後把這套做法寫進團隊規範",
     ],
     ai: "先用 Gherkin 寫情境，再讓 AI 協助產生測試與實作；2025-11 加入 agents.md 與 codex.config.json 作為 AI 協作文件",
-    image: projectImages["sports-data"],
     links: {},
   },
   {
@@ -82,7 +80,6 @@ export const projects = [
       "後端 33 個測試檔、715 個測試案例",
     ],
     ai: "把 AI 協作從「一個人對一個 Agent」變成有分工、審查與核准流程的團隊",
-    image: projectImages["agent-team"],
     links: {},
   },
   {
@@ -104,7 +101,6 @@ export const projects = [
       "工具本身有 85 個測試案例",
     ],
     ai: "本專案本身就是團隊的 AI 開發工具鏈",
-    image: projectImages["ai-standards"],
     links: {},
   },
   {
@@ -123,7 +119,6 @@ export const projects = [
       "規劃前端備援人力的培養方式，把適合的工項拆成循序漸進的工單",
     ],
     ai: "用自建的 Agent 指揮中心推進實際專案",
-    image: projectImages["survey-optimization"],
     links: {},
   },
   {
@@ -144,7 +139,6 @@ export const projects = [
       "補齊架構文件與 23 份頁面、元件文件，另有 QA 測試計畫",
       "人天估算：盤點兩層寫死主檔的技術債，估出建置 90 人天、年度維護 30 人天，並提出相容層拆除策略",
     ],
-    image: projectImages["finance-edu"],
     links: {},
   },
   {
@@ -162,7 +156,6 @@ export const projects = [
       "點擊案件列即擷取資料送至 Side Panel；AI 建議可一鍵回填舊系統表單",
     ],
     ai: "探索「AI 疊加在舊系統上」的整合模式",
-    image: projectImages["ai-extension"],
     links: {},
   },
   {
@@ -180,7 +173,6 @@ export const projects = [
       "CSV 與 XLSX 匯出",
       "axios 錯誤處理集中化，避免各頁面各自處理",
     ],
-    image: projectImages["course-matching"],
     links: {},
   },
   {
@@ -197,7 +189,6 @@ export const projects = [
       "用 Claude Code Stop hook 自動存檔協作紀錄",
       "累積 15 篇 lessons-learned，記錄 AI 協作中踩過的坑與流程修正",
     ],
-    image: projectImages["knowledge-base"],
     links: {},
   },
   {
@@ -213,7 +204,6 @@ export const projects = [
       "多重標籤篩選貼文、縣市 / 地區連動選單",
       "報名狀態判斷、團主與球友雙向回饋、行程管理",
     ],
-    image: projectImages["play-ball-now"],
     links: { github: "https://github.com/Yihui01251/Topic_PlayBallNow" },
   },
   {
@@ -233,9 +223,14 @@ export const projects = [
       "API 測試跑在本機的真實 D1 上並套用正式 migration；GitHub Actions 執行 lint、型別檢查、測試與建置",
       "字型在建置時依實際用字產生子集，由約 10 MB 降到約 170 KB",
     ],
-    image: projectImages["personal-site"],
     links: { github: "https://github.com/Yihui01251/YihuiPersonalWeb" },
   },
 ];
+
+// 圖片依 id 掛上：gallery 供詳情切換，image 是卡片封面
+export const projects = entries.map((project) => {
+  const gallery = projectGalleries[project.id];
+  return { ...project, gallery, image: gallery[0].src };
+});
 
 export const featuredProjects = projects.filter((p) => p.featured);
