@@ -14,7 +14,7 @@ export const PROJECT_FILTERS = [
 const entries = [
   {
     id: "media-platform",
-    title: "Channel+ 教育廣播電台前台",
+    title: "Channel+ 影音平台前台",
     type: "公司專案",
     period: "2025.01 — 至今",
     role: "前台主要開發者（自第一筆提交起獨立開發）",
@@ -22,7 +22,7 @@ const entries = [
     category: ["frontend", "fullstack"],
     tech: ["Nuxt3", "Vue3", "TypeScript", "Pinia", "Nitro Server Routes", "Vitest", "Playwright"],
     summary:
-      "政府教育廣播的 Nuxt 3 SSR 影音平台。從第一筆提交起負責前台開發，建立統一 API Layer、SSR 與 CSR 共用的分頁資料流與 Server Proxy，並處理正式環境的 SSR、合規與資安問題。",
+      "政府機關的 Nuxt 3 SSR 影音平台。從第一筆提交起負責前台開發，建立統一 API Layer、SSR 與 CSR 共用的分頁資料流與 Server Proxy，並處理正式環境的 SSR、合規與資安問題。",
     highlights: [
       "統一 API Layer（makeApiCall + Axios 攔截器），集中處理 loading、錯誤、401 / 403 與回傳格式",
       "SSR 與 CSR 共用的分頁資料流（useAsyncData + useInfinitePager），Server Proxy 統一處理 Cookie 與參數編碼",
@@ -37,7 +37,7 @@ const entries = [
   },
   {
     id: "sports-data",
-    title: "體大運動資料庫",
+    title: "大學運動資料庫",
     type: "公司專案",
     period: "2024.12 — 2026.02",
     role: "新增功能（2024.12 — 2025.03）、重構主導（2025.09 — 2026.02）",
@@ -105,7 +105,7 @@ const entries = [
   },
   {
     id: "survey-optimization",
-    title: "金融教育問卷系統優化",
+    title: "問卷與課程平台優化",
     type: "公司專案",
     period: "2026.12 — 進行中",
     role: "前端主責，並往後端延伸（後端由另一位工程師主責）",
@@ -123,7 +123,7 @@ const entries = [
   },
   {
     id: "finance-edu",
-    title: "金管會 金融教育問卷與課程平台",
+    title: "政府機關問卷與課程平台",
     type: "公司專案",
     period: "2024.11 — 至今",
     role: "接手除錯（2024.11 — 2025.10），2026 起為唯一前端",
@@ -160,7 +160,7 @@ const entries = [
   },
   {
     id: "course-matching",
-    title: "金管會 課程媒合及管理資訊系統",
+    title: "政府機關課程媒合及管理資訊系統",
     type: "公司專案",
     period: "2024.11 — 2025.07",
     role: "接手後前台獨立開發（main 分支 246 筆提交中 189 筆，77%）",

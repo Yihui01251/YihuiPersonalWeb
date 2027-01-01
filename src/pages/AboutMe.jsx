@@ -31,7 +31,7 @@ const timeline = [
   {
     date: `${workStartLabel} — 現在（${formatExperience()}）`,
     title: `${company}　${jobTitle}`,
-    desc: "Channel+ 前台主要開發者、主導體大運動資料庫重構、金融教育平台唯一前端、課程媒合系統前台獨立開發；建立團隊前端規範與 AI 工具鏈，並負責標案人天評估。",
+    desc: "Channel+ 前台主要開發者、主導大學運動資料庫重構、問卷與課程平台唯一前端、課程媒合系統前台獨立開發；建立團隊前端規範與 AI 工具鏈，並負責標案人天評估。",
     tech: ["Vue3", "Nuxt3", "TypeScript", "Vitest"],
     current: true,
   },
@@ -75,8 +75,8 @@ const AboutMe = () => {
         <div className="aboutMe-intro">
           <p>
             職訓時從手刻樣式與動畫打基本功，入職當週自學 Vue 就接手既有專案。
-            之後從第一筆提交開始負責 <strong>Channel+ 教育廣播電台前台（Nuxt 3 SSR）</strong>，
-            並主導<strong>體大運動資料庫</strong>的重構。
+            之後從第一筆提交開始負責 <strong>Channel+ 影音平台前台（Nuxt 3 SSR）</strong>，
+            並主導<strong>大學運動資料庫</strong>的重構。
           </p>
           <p>
             我從接手既有系統的前端工程師，成長為能<strong>定義架構</strong>、

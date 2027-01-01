@@ -20,8 +20,6 @@ import knowledgeBase from "./knowledge-base.webp";
 import knowledgeBase2 from "./knowledge-base-2.webp";
 import playBallNow from "./play-ball-now.webp";
 import playBallNow2 from "./play-ball-now-2.webp";
-import personalSite from "./personal-site.webp";
-import personalSite2 from "./personal-site-2.webp";
 import personalSite3 from "./personal-site-3.webp";
 import mediaPlatform3 from "./media-platform-3.webp";
 import mediaPlatform4 from "./media-platform-4.webp";
@@ -41,11 +39,8 @@ import playBallNowNoticePage from "./play-ball-now-notice-page.webp";
 import playBallNowCollectPage from "./play-ball-now-collect-page.webp";
 import playBallNowPersonalPage from "./play-ball-now-personal-page.webp";
 import playBallNowMobile from "./play-ball-now-mobile.webp";
-import personalSiteAboutPage from "./personal-site-about-page.webp";
-import personalSiteModalPage from "./personal-site-modal-page.webp";
 import personalSiteNotePage from "./personal-site-note-page.webp";
 import personalSiteGuestPage from "./personal-site-guest-page.webp";
-import personalSiteMobile from "./personal-site-mobile.webp";
 import agentTeamBoardPage from "./agent-team-board-page.webp";
 import agentTeamPendingPage from "./agent-team-pending-page.webp";
 import agentTeamAgentsPage from "./agent-team-agents-page.webp";
@@ -118,13 +113,8 @@ const projectGalleries = {
     { src: playBallNow2, caption: "使用流程（示意圖）" },
   ],
   "personal-site": [
-    { src: personalSite, caption: "首頁" },
-    { src: personalSiteAboutPage, caption: "關於我" },
-    { src: personalSite2, caption: "作品集頁" },
-    { src: personalSiteModalPage, caption: "作品詳情" },
     { src: personalSiteNotePage, caption: "學習紀錄" },
     { src: personalSiteGuestPage, caption: "留言板" },
-    { src: personalSiteMobile, caption: "手機版：首頁、作品集、詳情" },
     { src: personalSite3, caption: "全端架構（示意圖）" },
   ],
 };

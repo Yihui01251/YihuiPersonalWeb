@@ -29,7 +29,7 @@ const Home = () => {
         </div>
 
         <p className="hero-desc">
-          凌群電腦前端工程師。Channel+ 教育廣播電台前台（Nuxt 3 SSR）主要開發者、主導體大運動資料庫重構；
+          凌群電腦前端工程師。Channel+ 影音平台前台（Nuxt 3 SSR）主要開發者、主導大學運動資料庫重構；
           用契約、分層與測試約束 AI 產出，並把這套做法做成團隊的 Claude Code Plugin 與多 Agent 協作平台。
         </p>
         <div className="hero-cta">
